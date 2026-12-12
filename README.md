@@ -1,6 +1,6 @@
 # 👋👋 Hello, I'm UlcerGatsby
 
-![INFJ](https://img.shields.io/badge/MBTI-INFJ-blueviolet?style=flat-square)
+![INTJ](https://img.shields.io/badge/MBTI-INFJ-blueviolet?style=flat-square)
 ![Quality Control](https://img.shields.io/badge/Process%20%26%20Measurement-5Yrs-555555?style=flat-square&logo=precision-manufacturing&logoColor=white)
 ![Sales Management](https://img.shields.io/badge/Sales%20%26%20Debt-5Yrs-2E7D32?style=flat-square&logo=handshake&logoColor=white)
 ![Full Stack](https://img.shields.io/badge/Full%20Stack-8%20Months-0052CC?style=flat-square&logo=code&logoColor=white)
